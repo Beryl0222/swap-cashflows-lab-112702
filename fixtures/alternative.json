@@ -23,7 +23,10 @@
         "payDate": "2026-12-21",
         "nettingSet": "N1",
         "dayCount": "ACT/365",
-        "floorBps": 0
+        "floorBps": 0,
+        "currency": "CNY",
+        "payLeg": "fixed",
+        "receiveLeg": "floating"
       },
       {
         "id": "S2",
@@ -36,7 +39,11 @@
         "payDate": "2026-12-21",
         "nettingSet": "N2",
         "dayCount": "ACT/360",
-        "floorBps": 0
+        "floorBps": 0,
+        "currency": "CNY",
+        "payLeg": "fixed",
+        "receiveLeg": "floating",
+        "resetDate": "2026-11-20"
       }
     ],
     "collateral": {
@@ -47,357 +54,9 @@
   },
   "events": [
     {
-      "id": "on-39",
-      "sequence": 1,
-      "observedAt": "2026-12-25T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-25",
-        "bps": 289,
-        "published": "2026-12-25T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-38",
-      "sequence": 2,
-      "observedAt": "2026-12-24T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-24",
-        "bps": 288,
-        "published": "2026-12-24T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-37",
-      "sequence": 3,
-      "observedAt": "2026-12-23T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-23",
-        "bps": 287,
-        "published": "2026-12-23T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-36",
-      "sequence": 4,
-      "observedAt": "2026-12-22T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-22",
-        "bps": 286,
-        "published": "2026-12-22T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-35",
-      "sequence": 5,
-      "observedAt": "2026-12-21T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-21",
-        "bps": 285,
-        "published": "2026-12-21T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-32",
-      "sequence": 6,
-      "observedAt": "2026-12-18T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-18",
-        "bps": 282,
-        "published": "2026-12-18T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-31",
-      "sequence": 7,
-      "observedAt": "2026-12-17T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-17",
-        "bps": 281,
-        "published": "2026-12-17T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-30",
-      "sequence": 8,
-      "observedAt": "2026-12-16T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-16",
-        "bps": 280,
-        "published": "2026-12-16T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-29",
-      "sequence": 9,
-      "observedAt": "2026-12-15T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-15",
-        "bps": 279,
-        "published": "2026-12-15T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-28",
-      "sequence": 10,
-      "observedAt": "2026-12-14T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-14",
-        "bps": 278,
-        "published": "2026-12-14T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-25",
-      "sequence": 11,
-      "observedAt": "2026-12-11T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-11",
-        "bps": 275,
-        "published": "2026-12-11T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-24",
-      "sequence": 12,
-      "observedAt": "2026-12-10T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-10",
-        "bps": 274,
-        "published": "2026-12-10T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-23",
-      "sequence": 13,
-      "observedAt": "2026-12-09T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-09",
-        "bps": 273,
-        "published": "2026-12-09T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-22",
-      "sequence": 14,
-      "observedAt": "2026-12-08T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-08",
-        "bps": 272,
-        "published": "2026-12-08T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-21",
-      "sequence": 15,
-      "observedAt": "2026-12-07T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-07",
-        "bps": 271,
-        "published": "2026-12-07T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-18",
-      "sequence": 16,
-      "observedAt": "2026-12-04T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-04",
-        "bps": 268,
-        "published": "2026-12-04T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-17",
-      "sequence": 17,
-      "observedAt": "2026-12-03T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-03",
-        "bps": 267,
-        "published": "2026-12-03T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-16",
-      "sequence": 18,
-      "observedAt": "2026-12-02T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-02",
-        "bps": 266,
-        "published": "2026-12-02T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-15",
-      "sequence": 19,
-      "observedAt": "2026-12-01T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-12-01",
-        "bps": 265,
-        "published": "2026-12-01T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-14",
-      "sequence": 20,
-      "observedAt": "2026-11-30T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-30",
-        "bps": 264,
-        "published": "2026-11-30T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-11",
-      "sequence": 21,
-      "observedAt": "2026-11-27T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-27",
-        "bps": 261,
-        "published": "2026-11-27T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-10",
-      "sequence": 22,
-      "observedAt": "2026-11-26T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-26",
-        "bps": 260,
-        "published": "2026-11-26T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-9",
-      "sequence": 23,
-      "observedAt": "2026-11-25T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-25",
-        "bps": 259,
-        "published": "2026-11-25T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-8",
-      "sequence": 24,
-      "observedAt": "2026-11-24T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-24",
-        "bps": 258,
-        "published": "2026-11-24T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-7",
-      "sequence": 25,
-      "observedAt": "2026-11-23T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-23",
-        "bps": 257,
-        "published": "2026-11-23T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-4",
-      "sequence": 26,
-      "observedAt": "2026-11-20T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-20",
-        "bps": 254,
-        "published": "2026-11-20T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-3",
-      "sequence": 27,
-      "observedAt": "2026-11-19T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-19",
-        "bps": 253,
-        "published": "2026-11-19T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-2",
-      "sequence": 28,
-      "observedAt": "2026-11-18T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-18",
-        "bps": 252,
-        "published": "2026-11-18T01:00:00Z"
-      }
-    },
-    {
-      "id": "on-1",
-      "sequence": 29,
-      "observedAt": "2026-11-17T01:00:00+00:00",
-      "type": "rate_fixing",
-      "payload": {
-        "index": "ON",
-        "date": "2026-11-17",
-        "bps": 251,
-        "published": "2026-11-17T01:00:00Z"
-      }
-    },
-    {
       "id": "on-0",
-      "sequence": 30,
-      "observedAt": "2026-11-16T01:00:00+00:00",
+      "sequence": 1,
+      "observedAt": "2026-11-16T01:00:00Z",
       "type": "rate_fixing",
       "payload": {
         "index": "ON",
@@ -407,9 +66,57 @@
       }
     },
     {
+      "id": "on-1",
+      "sequence": 2,
+      "observedAt": "2026-11-17T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-17",
+        "bps": 251,
+        "published": "2026-11-17T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-2",
+      "sequence": 3,
+      "observedAt": "2026-11-18T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-18",
+        "bps": 252,
+        "published": "2026-11-18T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-3",
+      "sequence": 4,
+      "observedAt": "2026-11-19T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-19",
+        "bps": 253,
+        "published": "2026-11-19T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-4",
+      "sequence": 5,
+      "observedAt": "2026-11-20T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-20",
+        "bps": 254,
+        "published": "2026-11-20T01:00:00Z"
+      }
+    },
+    {
       "id": "e001",
-      "sequence": 31,
-      "observedAt": "2026-11-27T00:00:01+00:00",
+      "sequence": 6,
+      "observedAt": "2026-11-20T02:00:00Z",
       "type": "rate_fixing",
       "payload": {
         "index": "TERM",
@@ -419,8 +126,56 @@
       }
     },
     {
+      "id": "on-7",
+      "sequence": 7,
+      "observedAt": "2026-11-23T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-23",
+        "bps": 257,
+        "published": "2026-11-23T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-8",
+      "sequence": 8,
+      "observedAt": "2026-11-24T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-24",
+        "bps": 258,
+        "published": "2026-11-24T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-9",
+      "sequence": 9,
+      "observedAt": "2026-11-25T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-25",
+        "bps": 259,
+        "published": "2026-11-25T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-10",
+      "sequence": 10,
+      "observedAt": "2026-11-26T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-26",
+        "bps": 260,
+        "published": "2026-11-26T01:00:00Z"
+      }
+    },
+    {
       "id": "e002",
-      "sequence": 32,
+      "sequence": 11,
       "observedAt": "2026-11-27T00:00:02+00:00",
       "type": "amendment",
       "payload": {
@@ -432,7 +187,7 @@
     },
     {
       "id": "e003",
-      "sequence": 33,
+      "sequence": 12,
       "observedAt": "2026-11-27T00:00:03+00:00",
       "type": "consent",
       "payload": {
@@ -442,7 +197,7 @@
     },
     {
       "id": "e004",
-      "sequence": 34,
+      "sequence": 13,
       "observedAt": "2026-11-27T00:00:04+00:00",
       "type": "valuation",
       "payload": {
@@ -453,7 +208,7 @@
     },
     {
       "id": "e005",
-      "sequence": 35,
+      "sequence": 14,
       "observedAt": "2026-11-27T00:00:05+00:00",
       "type": "consent",
       "payload": {
@@ -462,9 +217,81 @@
       }
     },
     {
+      "id": "on-11",
+      "sequence": 15,
+      "observedAt": "2026-11-27T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-27",
+        "bps": 261,
+        "published": "2026-11-27T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-14",
+      "sequence": 16,
+      "observedAt": "2026-11-30T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-11-30",
+        "bps": 264,
+        "published": "2026-11-30T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-15",
+      "sequence": 17,
+      "observedAt": "2026-12-01T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-01",
+        "bps": 265,
+        "published": "2026-12-01T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-16",
+      "sequence": 18,
+      "observedAt": "2026-12-02T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-02",
+        "bps": 266,
+        "published": "2026-12-02T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-17",
+      "sequence": 19,
+      "observedAt": "2026-12-03T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-03",
+        "bps": 267,
+        "published": "2026-12-03T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-18",
+      "sequence": 20,
+      "observedAt": "2026-12-04T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-04",
+        "bps": 268,
+        "published": "2026-12-04T01:00:00Z"
+      }
+    },
+    {
       "id": "e006",
-      "sequence": 36,
-      "observedAt": "2026-11-27T00:00:06+00:00",
+      "sequence": 21,
+      "observedAt": "2026-12-05T02:00:00Z",
       "type": "termination",
       "payload": {
         "swap": "S2",
@@ -474,9 +301,21 @@
       }
     },
     {
+      "id": "on-21",
+      "sequence": 22,
+      "observedAt": "2026-12-07T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-07",
+        "bps": 271,
+        "published": "2026-12-07T01:00:00Z"
+      }
+    },
+    {
       "id": "e007",
-      "sequence": 37,
-      "observedAt": "2026-11-27T00:00:07+00:00",
+      "sequence": 23,
+      "observedAt": "2026-12-07T02:00:00Z",
       "type": "payment_report",
       "payload": {
         "obligation": "S2-termination",
@@ -485,15 +324,183 @@
       }
     },
     {
+      "id": "on-22",
+      "sequence": 24,
+      "observedAt": "2026-12-08T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-08",
+        "bps": 272,
+        "published": "2026-12-08T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-23",
+      "sequence": 25,
+      "observedAt": "2026-12-09T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-09",
+        "bps": 273,
+        "published": "2026-12-09T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-24",
+      "sequence": 26,
+      "observedAt": "2026-12-10T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-10",
+        "bps": 274,
+        "published": "2026-12-10T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-25",
+      "sequence": 27,
+      "observedAt": "2026-12-11T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-11",
+        "bps": 275,
+        "published": "2026-12-11T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-28",
+      "sequence": 28,
+      "observedAt": "2026-12-14T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-14",
+        "bps": 278,
+        "published": "2026-12-14T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-29",
+      "sequence": 29,
+      "observedAt": "2026-12-15T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-15",
+        "bps": 279,
+        "published": "2026-12-15T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-30",
+      "sequence": 30,
+      "observedAt": "2026-12-16T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-16",
+        "bps": 280,
+        "published": "2026-12-16T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-31",
+      "sequence": 31,
+      "observedAt": "2026-12-17T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-17",
+        "bps": 281,
+        "published": "2026-12-17T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-32",
+      "sequence": 32,
+      "observedAt": "2026-12-18T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-18",
+        "bps": 282,
+        "published": "2026-12-18T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-35",
+      "sequence": 33,
+      "observedAt": "2026-12-21T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-21",
+        "bps": 285,
+        "published": "2026-12-21T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-36",
+      "sequence": 34,
+      "observedAt": "2026-12-22T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-22",
+        "bps": 286,
+        "published": "2026-12-22T01:00:00Z"
+      }
+    },
+    {
       "id": "e008",
-      "sequence": 38,
-      "observedAt": "2026-11-27T00:00:08+00:00",
+      "sequence": 35,
+      "observedAt": "2026-12-22T02:00:00Z",
       "type": "rate_correction",
       "payload": {
         "index": "TERM",
         "date": "2026-11-20",
         "bps": 280,
         "published": "2026-12-22T02:00:00Z"
+      }
+    },
+    {
+      "id": "on-37",
+      "sequence": 36,
+      "observedAt": "2026-12-23T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-23",
+        "bps": 287,
+        "published": "2026-12-23T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-38",
+      "sequence": 37,
+      "observedAt": "2026-12-24T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-24",
+        "bps": 288,
+        "published": "2026-12-24T01:00:00Z"
+      }
+    },
+    {
+      "id": "on-39",
+      "sequence": 38,
+      "observedAt": "2026-12-25T01:00:00Z",
+      "type": "rate_fixing",
+      "payload": {
+        "index": "ON",
+        "date": "2026-12-25",
+        "bps": 289,
+        "published": "2026-12-25T01:00:00Z"
       }
     }
   ]

@@ -18,3 +18,5 @@ session.json 的 entities 为初始登记资料，events 为按 sequence 送达�
 这些输入可复制并修改为新的独立会话；它们没有预存成交分配、决策结果或业务账目。
 
 alternative.json 是独立会话，改变了一项实际输入事实；不要把两个会话合并成同一业务事件流。
+
+合约payLeg与receiveLeg均从本机构视角命名，notional与终止quantity的单位为分，currency为结算币种。TERM的resetDate是期初定价观察日；ON采用合约dayCount。published是利率首次对外可用时点，observedAt是本地实际收到时点，二者不可提前用于付款判断。
